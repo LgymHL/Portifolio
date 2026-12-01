@@ -221,7 +221,7 @@ strong { font-weight: 600; color: var(--acento-txt); }
   display: inline-block;
   padding: .85em 1.3em;
   border: 2px solid var(--acento);
-  border-radius: var(--raio);
+  border-radius: 50px;
   font-family: var(--f-mono);
   font-size: .9rem;
   font-weight: 700;
